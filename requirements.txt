@@ -1,0 +1,10 @@
+faster-whisper
+streamlit
+pandas
+numpy
+scipy
+scikit-learn
+soundfile
+jiwer
+plotly
+librosa

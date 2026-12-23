@@ -1,0 +1,6 @@
+﻿language,error_type,count,percentage
+ja,homophone_substitution,1,14.29
+ja,kanji_substitution,1,14.29
+ja,lexical_substitution,1,14.29
+ja,orthographic_variation,3,42.86
+ja,semantic_substitution,1,14.29

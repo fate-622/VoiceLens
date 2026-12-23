@@ -1,0 +1,11 @@
+﻿audio_id,language,review_metric,review_value,reference_text,hypothesis_text
+en_009,en,WER,0.2857,the aspect ratio of this format dividing by twelve to obtain the simplest whole-number ratio is therefore said to be 3:2,The aspect ratio of this format dividing by 12 to obtain the simplest whole number ratio is therefore said to be free to two.
+en_030,en,WER,0.2273,the other nominations include best picture director cinematography costume design film-editing original score production design sound editing sound mixing and original screenplay,"The other nominations include Best Picture, Director of Cinematography, Costume and Design, Film Editing, Original Score, Progression Design, Sound Editing, Sound Mixing, and Original Screenplay."
+en_025,en,WER,0.2,on 15 august 1940 the allies invaded southern france the invasion was called operation dragoon,"On August 15, 1940, the Allies invaded southern France and the invasion was called Operation Dragoon."
+en_011,en,WER,0.2,through the night between 150 and 200 copies were made now known as dunlap broadsides,So the night between 150 and 200 copies were made now known as the in-lap broadsides.
+en_014,en,WER,0.1818,the city is also the base to climb the nyiragongo volcano along with some of the cheapest mountain gorilla tracking in africa,The city is also the base to climb the Nai Rai Gango volcano along with some of the cheapest mountain gorilla trafficking in Africa.
+ja_004,ja,CER,0.2857,その長い顎には70本以上の鋭い歯が並び 口蓋には別の歯列があり つまりここを通ったら逃げ道はないということになります,その長い顎には70本以上の数という歯が並び、こうがいにはウェスの指列があり、つまりここを通ったら握りちゃわないということになります。
+ja_014,ja,CER,0.25,ロランド メンドーサはm16ライフルで観光客に発砲しました,ロランド面動作はM16ライフルで観光客に発泡しました。
+ja_019,ja,CER,0.2273,ヤギの家畜化は 約1万年前に始まり その中心はイランのザグロス山脈西部であったとされています,ヤギの価値区間は約1年万年前に始まり、その中心はイランのザグロス300生物であったとされています。
+ja_003,ja,CER,0.2254,バルセロナの公用語はカタルーニャ語とスペイン語です 約半数がカタルーニャ語を好み 大多数がカタルーニャ語を理解し ほぼ全員がスペイン語を知っています,バルセアの講義用語はカタルネゴとスペイン語です。 約半数がカタルネゴを好み、大多数がカタルネゴを理解し、 ほぼ全員がスペイン語を知っています。
+ja_023,ja,CER,0.2222,これは 一部の動詞と目的語を区別するうえで重要な方法です,これは一部の通した目的を区別する上で重要な方法です

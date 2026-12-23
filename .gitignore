@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE
+.vscode/
+
+# Raw audio data
+data/raw/
+*.wav
+*.mp3
+*.flac
+
+# Model cache
+models/
+.cache/
+huggingface/
+
+# Temporary files
+*.tmp
+*.log
+.DS_Store
+
+# Python environment
+.env
+
+# Large generated files
+*.zip

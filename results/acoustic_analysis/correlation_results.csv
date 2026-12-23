@@ -1,0 +1,6 @@
+﻿language,error_metric,feature,pearson_correlation,spearman_correlation,sample_size
+en,WER,duration_seconds,0.07119259473190245,0.029218227205007347,30
+en,WER,silence_ratio,0.03361715963008389,-0.0373218879034813,30
+en,WER,words_per_minute,-0.20088493185970327,-0.10889408523712354,30
+ja,CER,duration_seconds,-0.5046955576887571,-0.45174224965014015,30
+ja,CER,silence_ratio,0.3199179903303925,0.1953933471537653,30

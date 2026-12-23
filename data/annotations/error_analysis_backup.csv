@@ -1,0 +1,8 @@
+audio_id,language,error_type,reference_text,hypothesis_text,reference_span,hypothesis_span,review_status,notes
+ja_027,ja,homophone_substitution,地殻,近く,地殻,近く,text_reviewed,同音词转换错误
+ja_027,ja,semantic_substitution,奥側,横側,奥側,横側,text_reviewed,方位词替换错误
+ja_027,ja,orthographic_variation,70 km,70キロメートル,70 km,70キロメートル,needs_normalization,单位表记形式不同
+ja_027,ja,orthographic_variation,100 km,100キロメートル,100 km,100キロメートル,needs_normalization,单位表记形式不同
+ja_006,ja,kanji_substitution,群島,軍頭,群島,軍頭,audio_verified,音频与参考文本一致，模型汉字识别错误
+ja_006,ja,lexical_substitution,湖,水海,湖,水海,audio_verified,音频与参考文本一致，模型词语替换错误
+ja_006,ja,orthographic_variation,ヨット,よっと,ヨット,よっと,audio_verified,读音一致但假名表记不同ja_027,ja,homophone_substitution,地殻の厚さは 手前側が約70 km 奥側が約100 kmです,近くの厚さは手前側が約70キロメートル、横側が約100キロメートルです。,地殻,近く,audio_verified,音频与参考文本一致。「地殻」和「近く」读音相同，但模型选择了错误的汉字。
